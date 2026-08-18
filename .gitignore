@@ -1,0 +1,14 @@
+# build output
+build/
+out/
+.vs/
+
+# dependencies -- cloned by hand, see the git clone lines in CMakeLists.txt
+dep/
+
+# regenerated on every cmake configure, holds absolute machine-local paths
+compile_flags.txt
+
+# notebooks
+.ipynb_checkpoints/
+__pycache__/
